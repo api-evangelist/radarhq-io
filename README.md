@@ -64,23 +64,114 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Radar Kubernetes MCP Server is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
+Radar provides an open-source Kubernetes UI and a cloud‑hosted MCP server that aggregates cluster context, AI‑driven root‑cause analysis, and real‑time telemetry. It offers visualizations for workloads, topology, event timelines, GitOps drift detection, GPU/AI infrastructure monitoring, and integrates with tools like Argo CD, Flux, and external AI models. Radar aims to simplify Kubernetes observability and operations for developers and SREs, delivering both a free OSS version and a managed cloud service with advanced features and support.
 
-**Areas:** Company
+**Areas:** Company · Kubernetes · Observability · OpenSource · Cloud
 
 ## Radar Kubernetes MCP Server on APIs.io
 
 Everything profiled for Radar Kubernetes MCP Server is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/radarhq-io/](https://apis.io/providers/radarhq-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Radar API](https://apis.io/apis/radarhq-io/radar-api/) — Radar HTTP API as documented in the reference page.
+- [Radar Kubernetes MCP Server API](https://apis.io/apis/radarhq-io/radarhq-io-api/) — Radar Kubernetes MCP Server API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-27); not the provider's own…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Radar Kubernetes MCP Server API Rules](https://apis.io/rules/radarhq-io/radarhq-io-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Radar Kubernetes MCP Server Authentication](https://apis.io/security/radarhq-io/radarhq-io-authentication/)
+- [Radar Kubernetes MCP Server Domain Security](https://apis.io/security/radarhq-io/radarhq-io-domain-security/)
+- [Radar Kubernetes MCP Server Vulnerability Disclosure](https://apis.io/security/radarhq-io/radarhq-io-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Radar Kubernetes MCP Server Plans Pricing](https://apis.io/plans/radarhq-io/radarhq-io-plans-pricing/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://radarhq.io/)
+- [Documentation](https://radarhq.io/docs)
+- [Getting started](https://radarhq.io/docs/install)
+- [API reference](https://radarhq.io/docs)
+- [Pricing](https://radarhq.io/pricing)
+- [Sign up](https://radarhq.io/signup)
+- [Support](https://radarhq.io/community/slack)
+- [Blog](https://radarhq.io/blog)
+- [Security](https://radarhq.io/support#security)
+- [Terms of service](https://radarhq.io/terms-and-conditions)
+- [Privacy policy](https://radarhq.io/privacy-policy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/radarhq-io/](https://apis.io/providers/radarhq-io/).
+**Kin Score 4.4** — minimal · rubric 0.43.0 · scored 2026-12-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 33.9 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
+
+**Agent readiness 0.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 13.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/radarhq-io/](https://apis.io/providers/radarhq-io/).
 
 ## How this profile is made
 
